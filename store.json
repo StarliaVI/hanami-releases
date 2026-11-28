@@ -550,22 +550,22 @@
       "credits": "Dragon Ball: Raging Blast Reborn by Myowcha. Tag Team + rollback online by a friend of the project. Built with ReXGlue (BSD).",
       "builds": [
         {
-          "version": "0.2.46",
+          "version": "0.2.47",
           "label": "BETA 0.2.3",
-          "file": "builds/rb3/RB3-REBORN-0.2.46-beta.zip.part0",
+          "file": "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part0",
           "parts": [
-            "builds/rb3/RB3-REBORN-0.2.46-beta.zip.part0",
-            "builds/rb3/RB3-REBORN-0.2.46-beta.zip.part1",
-            "builds/rb3/RB3-REBORN-0.2.46-beta.zip.part2"
+            "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part0",
+            "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part1",
+            "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part2"
           ],
-          "size": 150258102,
+          "size": 150258767,
           "date": "2026-11-28",
           "rebuild": false,
-          "notes": "- Player 2 / guest can now vanish the smash attack high follow-up, like player 1 / host.\n- Kid Trunks, Goten, their Super Saiyan forms and Videl can no longer loop their ground grab into an infinite.\n- Vegeta's signature no longer hits opponents who are down, so the smash low loop is gone (Majin Vegeta too).\n- Character select cursors now start on Goku and Vegeta.\n- Team Battle's switch panel shows Raging Blast 1 portraits, and Meta Cooler has his Raging Blast 2 shading back.\n- Online: the flying up / down sound no longer loops all match, and cancel sounds no longer go silent.\n- Both players need BETA 0.2.3 to play online.\n",
+          "notes": "- Hotfix: the RB + B dash chase (\"Crash!\") works again when player 1 chases player 2 - BETA 0.2.3's first build broke it.\n- Player 2 / guest can now vanish the smash attack high follow-up, like player 1 / host.\n- Kid Trunks, Goten, their Super Saiyan forms and Videl can no longer loop their ground grab into an infinite.\n- Vegeta's signature no longer hits opponents who are down, so the smash low loop is gone (Majin Vegeta too).\n- Character select cursors now start on Goku and Vegeta.\n- Team Battle's switch panel shows Raging Blast 1 portraits, and Meta Cooler has his Raging Blast 2 shading back.\n- Online: the flying up / down sound no longer loops all match, and cancel sounds no longer go silent.\n- Moving your Reborn folder to another drive no longer stops the install.\n- Both players need the latest BETA 0.2.3 (hotfix) to play online.\n",
           "popup": {
             "title": "What's new in BETA 0.2.3",
-            "subtitle": "Three more infinites gone ✿",
-            "notes": "## Fixed\n- Player 2 / guest can now vanish the smash attack high follow-up (the Y teleport), like player 1 / host always could\n- Kid Trunks, Goten, their Super Saiyan forms and Videl: their ground grab can no longer be looped into an infinite. The kids now use Vegito's ground grab and Videl uses Meta Cooler's\n- Vegeta's signature no longer hits opponents who are down, so smash low into signature can't be looped anymore (every Vegeta with that signature, Majin Vegeta included)\n- Character select: the 1P / 2P cursors now start on Goku and Vegeta instead of Tien and Chiaotzu\n## Looks\n- Team Battle's switch panel now shows Raging Blast 1 portraits\n- Meta Cooler has his Raging Blast 2 shading back\n## Online\n- The flying up / down sound no longer keeps looping all match, and cancel sounds no longer go silent\n- Both players need BETA 0.2.3 to play online\n"
+            "subtitle": "Hotfix: the dash chase is back ✿",
+            "notes": "## Hotfix\n- The RB + B dash chase (\"Crash!\") works again when player 1 chases player 2. The first BETA 0.2.3 build broke it while fixing player 2's vanish; player 2 can still vanish the smash high follow-up\n## Fixed\n- Player 2 / guest can now vanish the smash attack high follow-up (the Y teleport), like player 1 / host always could\n- Kid Trunks, Goten, their Super Saiyan forms and Videl: their ground grab can no longer be looped into an infinite. The kids now use Vegito's ground grab and Videl uses Meta Cooler's\n- Vegeta's signature no longer hits opponents who are down, so smash low into signature can't be looped anymore (every Vegeta with that signature, Majin Vegeta included)\n- Character select: the 1P / 2P cursors now start on Goku and Vegeta instead of Tien and Chiaotzu\n## Looks\n- Team Battle's switch panel now shows Raging Blast 1 portraits\n- Meta Cooler has his Raging Blast 2 shading back\n## Online\n- The flying up / down sound no longer keeps looping all match, and cancel sounds no longer go silent\n- Both players need the latest BETA 0.2.3 (with the hotfix) to play online\n## Install\n- Moved your Reborn folder to another drive? The installer now notices and rebuilds the game there instead of stopping\n"
           }
         }
       ],
