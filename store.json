@@ -538,6 +538,8 @@
           "mod_work/rb3_exe/rb3_ultimates_selected.txt",
           "mod_work/character_select/cs3d",
           "SDK/out",
+          "rb1_cache",
+          "rb1_iso.txt",
           "install.log"
         ],
         "needs": "Raging Blast Reborn is built on your PC from your own discs: it needs your Raging Blast 2 (USA) and Raging Blast 1 (USA) ISOs. Pick your Raging Blast 2 ISO here, and the installer then asks for Raging Blast 1 (Reborn uses its characters and maps).\n\nFirst install only: to build the game, Hanami installs Microsoft's free C++ build tools if they're missing - Visual Studio Build Tools, plus CMake, Ninja and LLVM/Clang. Windows asks you to allow each one, and the Visual Studio Installer may pop up while they install - that's expected.\n\nPlease keep these tools installed afterwards: every Reborn update rebuilds the game on your PC with them, so removing them means the next update has to download them all again.\n\nBuilding takes about 10-25 minutes and needs about 40 GB free."
@@ -550,22 +552,22 @@
       "credits": "Dragon Ball: Raging Blast Reborn by Myowcha. Tag Team + rollback online by a friend of the project. Built with ReXGlue (BSD).",
       "builds": [
         {
-          "version": "0.2.47",
-          "label": "BETA 0.2.3",
-          "file": "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part0",
+          "version": "0.2.48",
+          "label": "BETA 0.3",
+          "file": "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part0",
           "parts": [
-            "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part0",
-            "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part1",
-            "builds/rb3/RB3-REBORN-0.2.47-beta.zip.part2"
+            "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part0",
+            "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part1",
+            "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part2"
           ],
-          "size": 150258767,
-          "date": "2026-11-28",
+          "size": 155680783,
+          "date": "2026-11-29",
           "rebuild": false,
-          "notes": "- Hotfix: the RB + B dash chase (\"Crash!\") works again when player 1 chases player 2 - BETA 0.2.3's first build broke it.\n- Player 2 / guest can now vanish the smash attack high follow-up, like player 1 / host.\n- Kid Trunks, Goten, their Super Saiyan forms and Videl can no longer loop their ground grab into an infinite.\n- Vegeta's signature no longer hits opponents who are down, so the smash low loop is gone (Majin Vegeta too).\n- Character select cursors now start on Goku and Vegeta.\n- Team Battle's switch panel shows Raging Blast 1 portraits, and Meta Cooler has his Raging Blast 2 shading back.\n- Online: the flying up / down sound no longer loops all match, and cancel sounds no longer go silent.\n- Moving your Reborn folder to another drive no longer stops the install.\n- Both players need the latest BETA 0.2.3 (hotfix) to play online.\n",
+          "notes": "- All AI art has been removed. It's replaced with concept art that fans made for RB3 more than 10 years ago, and any art that wasn't made for RB3 now uses anime art, like the online menus already did.\n- Brand-new animated main menu, with the Battle, Online Battle, Battle Lobby and online result screens restyled to match.\n- New: press RT / R2 on the stage select to switch a stage between its Raging Blast 1 and Raging Blast 2 maps, offline and online.\n- Raging Blast 1 music on the title screen, main menu, Battle menu and online menus.\n- Goku's Yardrat costume now shows in battle in every form.\n- Vegeta's signature hits again after a smash low in the air.\n- The online select screens' countdown timer no longer clips into the character grid, and it has a new look.\n- Both players need BETA 0.3 to play online.\n",
           "popup": {
-            "title": "What's new in BETA 0.2.3",
-            "subtitle": "Hotfix: the dash chase is back ✿",
-            "notes": "## Hotfix\n- The RB + B dash chase (\"Crash!\") works again when player 1 chases player 2. The first BETA 0.2.3 build broke it while fixing player 2's vanish; player 2 can still vanish the smash high follow-up\n## Fixed\n- Player 2 / guest can now vanish the smash attack high follow-up (the Y teleport), like player 1 / host always could\n- Kid Trunks, Goten, their Super Saiyan forms and Videl: their ground grab can no longer be looped into an infinite. The kids now use Vegito's ground grab and Videl uses Meta Cooler's\n- Vegeta's signature no longer hits opponents who are down, so smash low into signature can't be looped anymore (every Vegeta with that signature, Majin Vegeta included)\n- Character select: the 1P / 2P cursors now start on Goku and Vegeta instead of Tien and Chiaotzu\n## Looks\n- Team Battle's switch panel now shows Raging Blast 1 portraits\n- Meta Cooler has his Raging Blast 2 shading back\n## Online\n- The flying up / down sound no longer keeps looping all match, and cancel sounds no longer go silent\n- Both players need the latest BETA 0.2.3 (with the hotfix) to play online\n## Install\n- Moved your Reborn folder to another drive? The installer now notices and rebuilds the game there instead of stopping\n"
+            "title": "What's new in BETA 0.3",
+            "subtitle": "A brand-new main menu ✿",
+            "notes": "## Art\n- All AI art has been removed. It's replaced with concept art that fans made for RB3 more than 10 years ago\n- Any art that wasn't made for RB3 now uses anime art, like the online menus already did\n## New main menu\n- A brand-new animated main menu, based on a fan's RB3 concept, with new menu titles, descriptions and Confirm / Back prompts\n- The Battle and Online Battle menus have new pictures and the same new look, and so do the Battle Lobby and the online result screen\n- Raging Blast 1 music: 'Expectation' and 'Beginning to the Story' on the title screen and main menu, 'Final Confrontation' on the Battle menu and 'Explosion' in the online menus\n## New: RB1 / RB2 maps\n- On the stage select, press RT / R2 to switch a stage between its Raging Blast 1 and Raging Blast 2 versions (the picture switches too). Works on Wasteland, Rocky Land, Planet Namek, Ruined Planet Namek, Ruined City, Cell Game Arena, Island, Supreme Kai's World and Cave, offline and online\n- The RB2 maps come from your own Raging Blast 2 disc, so nothing extra is downloaded (about 440 MB more on disk)\n## Fixed\n- Goku's 7th costume (Yardrat) now shows in battle in every form (base, Super Saiyan, Super Saiyan 2 and 3) with RB1-style shading. Super Saiyan 3 keeps the Dragon Fist dragon\n- Vegeta's signature hits again after a smash low in the air. BETA 0.2.3's downed-opponent fix now only applies on the ground\n- Online character and stage select: the countdown timer no longer clips into the character grid, and it's redrawn in Reborn's style\n## Online\n- Both players need BETA 0.3 to play online\n"
           }
         }
       ],
