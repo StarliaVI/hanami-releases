@@ -552,16 +552,16 @@
       "credits": "Dragon Ball: Raging Blast Reborn by Myowcha. Tag Team + rollback online by a friend of the project. Built with ReXGlue (BSD).",
       "builds": [
         {
-          "version": "0.2.53",
+          "version": "0.2.54",
           "label": "BETA 0.4",
-          "file": "builds/rb3/RB3-REBORN-0.2.53-beta.zip.part0",
+          "file": "builds/rb3/RB3-REBORN-0.2.54-beta.zip.part0",
           "parts": [
-            "builds/rb3/RB3-REBORN-0.2.53-beta.zip.part0",
-            "builds/rb3/RB3-REBORN-0.2.53-beta.zip.part1",
-            "builds/rb3/RB3-REBORN-0.2.53-beta.zip.part2",
-            "builds/rb3/RB3-REBORN-0.2.53-beta.zip.part3"
+            "builds/rb3/RB3-REBORN-0.2.54-beta.zip.part0",
+            "builds/rb3/RB3-REBORN-0.2.54-beta.zip.part1",
+            "builds/rb3/RB3-REBORN-0.2.54-beta.zip.part2",
+            "builds/rb3/RB3-REBORN-0.2.54-beta.zip.part3"
           ],
-          "size": 224183609,
+          "size": 223941058,
           "date": "2026-12-01",
           "rebuild": false,
           "notes": "- Hotfix: fixes the game not starting after the BETA 0.4 update (\"The game files could not be rebuilt\"), and updates that could stop with a \"Directory not empty\" error.\n- Five new stages: Hyperbolic Time Chamber, Hell, Space Earth, Space Planet Vegeta and Nameless Planet.\n- Bardock gets his own Super Saiyan form, and Goku's End of Z and Teen Gohan's Bojack movie outfits join the costumes.\n- Balance changes for Turles, Raditz and Burter.\n- Character select: the 3D fighters are bigger, stand on the ground, move smoothly and strike their pose when picked, and the broken-looking ones are fixed.\n- Sharper picture: the new recommended \"Auto\" graphics setting draws the game to fit your screen, with AMD FSR sharpening at 100%.\n- This update needs your Raging Blast 1 ISO once: it uses the one you picked last time if it's still there, otherwise it asks you for it.\n- Both players need BETA 0.4 to play online.\n",
