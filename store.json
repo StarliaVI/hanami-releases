@@ -552,22 +552,23 @@
       "credits": "Dragon Ball: Raging Blast Reborn by Myowcha. Tag Team + rollback online by a friend of the project. Built with ReXGlue (BSD).",
       "builds": [
         {
-          "version": "0.2.48",
-          "label": "BETA 0.3",
-          "file": "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part0",
+          "version": "0.2.49",
+          "label": "BETA 0.4",
+          "file": "builds/rb3/RB3-REBORN-0.2.49-beta.zip.part0",
           "parts": [
-            "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part0",
-            "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part1",
-            "builds/rb3/RB3-REBORN-0.2.48-beta.zip.part2"
+            "builds/rb3/RB3-REBORN-0.2.49-beta.zip.part0",
+            "builds/rb3/RB3-REBORN-0.2.49-beta.zip.part1",
+            "builds/rb3/RB3-REBORN-0.2.49-beta.zip.part2",
+            "builds/rb3/RB3-REBORN-0.2.49-beta.zip.part3"
           ],
-          "size": 155680783,
-          "date": "2026-11-29",
+          "size": 229265649,
+          "date": "2026-12-01",
           "rebuild": false,
-          "notes": "- All AI art has been removed. It's replaced with concept art that fans made for RB3 more than 10 years ago, and any art that wasn't made for RB3 now uses anime art, like the online menus already did.\n- Brand-new animated main menu, with the Battle, Online Battle, Battle Lobby and online result screens restyled to match.\n- New: press RT / R2 on the stage select to switch a stage between its Raging Blast 1 and Raging Blast 2 maps, offline and online.\n- Raging Blast 1 music on the title screen, main menu, Battle menu and online menus.\n- Goku's Yardrat costume now shows in battle in every form.\n- Vegeta's signature hits again after a smash low in the air.\n- The online select screens' countdown timer no longer clips into the character grid, and it has a new look.\n- Both players need BETA 0.3 to play online.\n",
+          "notes": "- Five new stages: Hyperbolic Time Chamber, Hell, Space Earth, Space Planet Vegeta and Nameless Planet.\n- Bardock gets his own Super Saiyan form, and Goku's End of Z and Teen Gohan's Bojack movie outfits join the costumes.\n- Balance changes for Turles, Raditz and Burter.\n- Character select: the 3D fighters are bigger, stand on the ground, move smoothly and strike their pose when picked, and the broken-looking ones are fixed.\n- Sharper picture: the new recommended \"Auto\" graphics setting draws the game to fit your screen, with AMD FSR sharpening at 100%.\n- This update needs your Raging Blast 1 ISO once: it uses the one you picked last time if it's still there, otherwise it asks you for it.\n- Both players need BETA 0.4 to play online.\n",
           "popup": {
-            "title": "What's new in BETA 0.3",
-            "subtitle": "A brand-new main menu ✿",
-            "notes": "## Art\n- All AI art has been removed. It's replaced with concept art that fans made for RB3 more than 10 years ago\n- Any art that wasn't made for RB3 now uses anime art, like the online menus already did\n## New main menu\n- A brand-new animated main menu, based on a fan's RB3 concept, with new menu titles, descriptions and Confirm / Back prompts\n- The Battle and Online Battle menus have new pictures and the same new look, and so do the Battle Lobby and the online result screen\n- Raging Blast 1 music: 'Expectation' and 'Beginning to the Story' on the title screen and main menu, 'Final Confrontation' on the Battle menu and 'Explosion' in the online menus\n## New: RB1 / RB2 maps\n- On the stage select, press RT / R2 to switch a stage between its Raging Blast 1 and Raging Blast 2 versions (the picture switches too). Works on Wasteland, Rocky Land, Planet Namek, Ruined Planet Namek, Ruined City, Cell Game Arena, Island, Supreme Kai's World and Cave, offline and online\n- The RB2 maps come from your own Raging Blast 2 disc, so nothing extra is downloaded (about 440 MB more on disk)\n## Fixed\n- Goku's 7th costume (Yardrat) now shows in battle in every form (base, Super Saiyan, Super Saiyan 2 and 3) with RB1-style shading. Super Saiyan 3 keeps the Dragon Fist dragon\n- Vegeta's signature hits again after a smash low in the air. BETA 0.2.3's downed-opponent fix now only applies on the ground\n- Online character and stage select: the countdown timer no longer clips into the character grid, and it's redrawn in Reborn's style\n## Online\n- Both players need BETA 0.3 to play online\n"
+            "title": "What's new in BETA 0.4",
+            "subtitle": "Five new stages and a sharper picture ✿",
+            "notes": "## New stages\n- Hyperbolic Time Chamber, with a destructible building and animated hourglasses\n- Hell: purple ground and a sunset sky; the spike trees and the big candy beans break\n- Space Earth: breakable asteroids, and you float the whole fight\n- Space Planet Vegeta\n- Nameless Planet\n## Characters\n- Bardock has his own Super Saiyan form: transform and revert in battle. As a Super Saiyan he also gets Ultimate Gohan's cancels on top of his own\n- New costumes: Goku's End of Z outfit (replaces the old one) and Teen Gohan's Bojack movie outfit\n## Balance\n- Turles: his Smash 3 follow-up now connects (it can't be vanished or guarded out of), his Smash 4 can't be vanished, and his rush finisher can cancel into a ki blast (tapped or charged), like SSJ2 Teen Gohan\n- Raditz: Ultimate Gohan's cancels on top of his own; his signature counter now also catches charge attacks and smashes; charge ki blasts fired as a cancel can't be guarded or vanished; defence raised to Bardock's, attack slightly up\n- Burter: defence raised from one of the lowest in the game to mid-roster\n## Character select\n- The 3D fighters are bigger, stand on the ground, move smoothly and strike their pose when you pick them\n- Fighters that looked broken are fixed: blotchy clothes, holes in Yamcha's gi, capes sticking out, tired or half-closed eyes, cross-eyed stares, Fat Buu's eyes open and Tien's third eye shut\n- The countdown timer sits in the right place, with new Reborn-style digits\n## Sharper picture\n- The recommended graphics setting is now \"Auto\": the game is drawn to fit your screen (1440p on 1080p and bigger screens) instead of upscaling 720p\n- AMD FSR sharpening is on at 100% by default, and the ground stays sharp at a slant\n- \"720p + FSR (light)\" keeps a lighter option for weaker PCs - change it any time under Graphics on the game's page\n## Updating\n- This update needs your Raging Blast 1 ISO once: it uses the one you picked last time if it's still there, otherwise it asks you for it. Later updates won't ask again\n- Both players need BETA 0.4 to play online\n"
           }
         }
       ],
@@ -601,22 +602,34 @@
           },
           {
             "id": "fsr1080",
-            "name": "1080p (FSR)",
-            "desc": "Drawn at 720p and upscaled to 1080p with AMD FSR - looks much better and stays light. Recommended.",
+            "name": "Auto (sharpest for your screen)",
+            "desc": "Drawn to fit your screen (1440p on 1080p and bigger screens, so 1080p screens get a supersampled picture) and sharpened with AMD FSR at full strength. Recommended.",
+            "lines": [
+              "--tag_team_auto_resolution=true",
+              "--tag_team_present_max_height=0",
+              "--anisotropic_override=5"
+            ]
+          },
+          {
+            "id": "light720",
+            "name": "720p + FSR (light)",
+            "desc": "Drawn at 720p and upscaled to your screen with AMD FSR at full sharpening - softer than Auto, but much lighter on your graphics card.",
             "lines": [
               "--resolution_scale=1",
               "--present_effect=fsr",
-              "--tag_team_present_max_height=1080"
+              "--tag_team_present_max_height=0",
+              "--anisotropic_override=5"
             ]
           },
           {
             "id": "q1440",
             "name": "1440p",
-            "desc": "Drawn at 2560x1440 - the sharpest picture, but very demanding: needs a strong graphics card.",
+            "desc": "Always drawn at 2560x1440 and sharpened with AMD FSR at full strength, whatever your screen.",
             "lines": [
               "--resolution_scale=2",
-              "--present_effect=bilinear",
-              "--tag_team_present_max_height=0"
+              "--present_effect=fsr",
+              "--tag_team_present_max_height=0",
+              "--anisotropic_override=5"
             ]
           },
           {
