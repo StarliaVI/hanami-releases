@@ -552,18 +552,18 @@
       "credits": "Dragon Ball: Raging Blast Reborn by Myowcha. Tag Team + rollback online by a friend of the project. Built with ReXGlue (BSD).",
       "builds": [
         {
-          "version": "0.2.62",
+          "version": "0.2.63",
           "label": "BETA 0.5",
-          "file": "builds/rb3/RB3-REBORN-0.2.62-beta.zip.part0",
+          "file": "builds/rb3/RB3-REBORN-0.2.63-beta.zip.part0",
           "parts": [
-            "builds/rb3/RB3-REBORN-0.2.62-beta.zip.part0",
-            "builds/rb3/RB3-REBORN-0.2.62-beta.zip.part1",
-            "builds/rb3/RB3-REBORN-0.2.62-beta.zip.part2",
-            "builds/rb3/RB3-REBORN-0.2.62-beta.zip.part3",
-            "builds/rb3/RB3-REBORN-0.2.62-beta.zip.part4",
-            "builds/rb3/RB3-REBORN-0.2.62-beta.zip.part5"
+            "builds/rb3/RB3-REBORN-0.2.63-beta.zip.part0",
+            "builds/rb3/RB3-REBORN-0.2.63-beta.zip.part1",
+            "builds/rb3/RB3-REBORN-0.2.63-beta.zip.part2",
+            "builds/rb3/RB3-REBORN-0.2.63-beta.zip.part3",
+            "builds/rb3/RB3-REBORN-0.2.63-beta.zip.part4",
+            "builds/rb3/RB3-REBORN-0.2.63-beta.zip.part5"
           ],
-          "size": 358866862,
+          "size": 358867182,
           "date": "2026-12-10",
           "rebuild": true,
           "notes": "- New fighters: GT Goku (with his Super Saiyan, Super Saiyan 3 and Super Saiyan 4 forms), SSJ4 Vegeta, SSJ4 Gogeta, Pan and Evil Buu.\n- Planet Destruction: land Kid Buu's Planet Burst, Frieza (1st Form)'s Supernova or Super Perfect Cell's Spirit Bomb on an Earth stage and the planet is destroyed - a full cutscene, then the fight carries on in space. Works online and in Tag Team too.\n- Online: a FighterZ-style ping and input delay display, and the input delay now follows your ping during the match (1 frame under 60 ms, up to 6 frames from 180 ms).\n- New character select screen with an animated background.\n- Options > Advanced Binding: remap the controller and keyboard, with a layout for each player.\n- Options > Graphics: change graphics settings in the game, applied instantly.\n- Tag Team: rebuilt menus, a new Team Select menu, stacked health bars for your allies and enemies, and transformations now work.\n- Fixed the big frame-rate drop when a fight starts.\n- The RB2 versions of the stages and the RB1/RB2 stage toggle are removed - Reborn uses the RB1 stages only.\n- This update needs your Raging Blast 1 ISO once: it uses the one you picked last time if it's still there, otherwise it asks you for it.\n- Both players need BETA 0.5 to play online.\n",
