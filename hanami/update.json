@@ -1,13 +1,13 @@
 {
-  "version": "4.6.22",
+  "version": "4.6.23",
   "electron": "45.3.2",
-  "date": "2026-12-03T21:13:21.669Z",
-  "notes": "Graphics you change inside a game now carry over: when the game closes, Hanami picks up the new setting and shows it on the game's Graphics button, and the next launch keeps it (Raging Blast Reborn 0.5's Options > Graphics).",
+  "date": "2026-12-10T22:56:00.808Z",
+  "notes": "- Raging Blast Reborn (and other recomps built on your PC) can't be installed on Linux or a Steam Deck yet - they need Windows' own build tools. Hanami running through Wine/Proton now says so before anything downloads, instead of finishing an install that built nothing and showing a Play button that doesn't work.\n- A build install now only counts as finished if the game's installer really ran; if it didn't, Hanami says so and you can try again.",
   "files": [
     {
       "path": "app.asar",
-      "sha256": "5731604b8a89273b3af7ee7d1d0193062438e0ba735cb687315b144475211b6e",
-      "size": 1870619
+      "sha256": "58026c8c13903ff29cc27d3a9a323bbfe7d39e78ced374dfa28596498b395556",
+      "size": 1872782
     },
     {
       "path": "app.asar.unpacked/node_modules/@koromix/koffi-win32-x64/win32_x64/koffi.node",

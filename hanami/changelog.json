@@ -1,5 +1,10 @@
 [
   {
+    "version": "4.6.23",
+    "date": "2026-12-10",
+    "notes": "- Raging Blast Reborn (and other recomps built on your PC) can't be installed on Linux or a Steam Deck yet - they need Windows' own build tools. Hanami running through Wine/Proton now says so before anything downloads, instead of finishing an install that built nothing and showing a Play button that doesn't work.\n- A build install now only counts as finished if the game's installer really ran; if it didn't, Hanami says so and you can try again."
+  },
+  {
     "version": "4.6.22",
     "date": "2026-12-03",
     "notes": "Graphics you change inside a game now carry over: when the game closes, Hanami picks up the new setting and shows it on the game's Graphics button, and the next launch keeps it (Raging Blast Reborn 0.5's Options > Graphics)."
