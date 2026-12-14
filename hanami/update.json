@@ -1,13 +1,13 @@
 {
-  "version": "4.6.23",
+  "version": "4.7.0",
   "electron": "45.3.2",
-  "date": "2026-12-10T22:56:00.808Z",
-  "notes": "- Raging Blast Reborn (and other recomps built on your PC) can't be installed on Linux or a Steam Deck yet - they need Windows' own build tools. Hanami running through Wine/Proton now says so before anything downloads, instead of finishing an install that built nothing and showing a Play button that doesn't work.\n- A build install now only counts as finished if the game's installer really ran; if it didn't, Hanami says so and you can try again.",
+  "date": "2026-12-14T20:45:45.612Z",
+  "notes": "## A new Home\n- The game you're on now has a big cover on the left, with its name, playtime and Play beside it and the row of your games underneath. Move along the row and the next game becomes the big one.\n- New cards under it: Continue playing, Friends online and Achievements, then Recent installs, News / Updates from the Store, and What's new on Hanami (which turns into the update button when a new Hanami is out).\n- On a controller, left and right stay on your games, up goes to Play, and down from Play takes you back to the same game.",
   "files": [
     {
       "path": "app.asar",
-      "sha256": "58026c8c13903ff29cc27d3a9a323bbfe7d39e78ced374dfa28596498b395556",
-      "size": 1872782
+      "sha256": "ecbaa198fd5aed72906dd232c618e16569a699532aee71a6fbe59ff4ab4069fd",
+      "size": 1890283
     },
     {
       "path": "app.asar.unpacked/node_modules/@koromix/koffi-win32-x64/win32_x64/koffi.node",
