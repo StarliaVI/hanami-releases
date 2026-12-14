@@ -1,5 +1,10 @@
 [
   {
+    "version": "4.7.1",
+    "date": "2026-12-14",
+    "notes": "- Home fills your screen now: the game starts right under the top bar and the cards reach all the way down (taller screens get taller cards).\n- Wi-Fi / Ethernet in the top bar: your Wi-Fi signal in bars, or an Ethernet icon when you're plugged in.\n- News: the News card opens a Recent news pop-up on the home screen - pick a game, read its latest post and earlier news. Posts you haven't read are marked Unread.\n- The home shows the game's name beside its big cover."
+  },
+  {
     "version": "4.7.0",
     "date": "2026-12-14",
     "notes": "## A new Home\n- The game you're on now has a big cover on the left, with its name, playtime and Play beside it and the row of your games underneath. Move along the row and the next game becomes the big one.\n- New cards under it: Continue playing, Friends online and Achievements, then Recent installs, News / Updates from the Store, and What's new on Hanami (which turns into the update button when a new Hanami is out).\n- On a controller, left and right stay on your games, up goes to Play, and down from Play takes you back to the same game."

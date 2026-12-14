@@ -1,13 +1,13 @@
 {
-  "version": "4.7.0",
+  "version": "4.7.1",
   "electron": "45.3.2",
-  "date": "2026-12-14T20:45:45.612Z",
-  "notes": "## A new Home\n- The game you're on now has a big cover on the left, with its name, playtime and Play beside it and the row of your games underneath. Move along the row and the next game becomes the big one.\n- New cards under it: Continue playing, Friends online and Achievements, then Recent installs, News / Updates from the Store, and What's new on Hanami (which turns into the update button when a new Hanami is out).\n- On a controller, left and right stay on your games, up goes to Play, and down from Play takes you back to the same game.",
+  "date": "2026-12-14T20:56:45.766Z",
+  "notes": "- Home fills your screen now: the game starts right under the top bar and the cards reach all the way down (taller screens get taller cards).\n- Wi-Fi / Ethernet in the top bar: your Wi-Fi signal in bars, or an Ethernet icon when you're plugged in.\n- News: the News card opens a Recent news pop-up on the home screen - pick a game, read its latest post and earlier news. Posts you haven't read are marked Unread.\n- The home shows the game's name beside its big cover.",
   "files": [
     {
       "path": "app.asar",
-      "sha256": "ecbaa198fd5aed72906dd232c618e16569a699532aee71a6fbe59ff4ab4069fd",
-      "size": 1890283
+      "sha256": "6a8e4fc94b0094bf61a7adb0e67346c462c8e8713effbbb5c62df224d22f3a9c",
+      "size": 1909141
     },
     {
       "path": "app.asar.unpacked/node_modules/@koromix/koffi-win32-x64/win32_x64/koffi.node",
