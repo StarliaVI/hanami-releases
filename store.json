@@ -578,18 +578,17 @@
         "exe": "Play Raging Blast 2.exe",
         "cwd": ".",
         "profileFile": "TagTeam/play_launch_args.txt",
-        "defaultProfile": "fsr1080",
+        "defaultProfile": "light720",
         "profiles": [
           {
-            "id": "potato480",
-            "name": "Potato (480p)",
-            "desc": "The lightest option, for weak PCs and laptops: the picture is shown at 480p and stretched to fit your screen, so it looks softer, and the fight recordings kept for testing are skipped. The game itself still draws at its own 720p.",
+            "id": "light720",
+            "name": "720p (recommended)",
+            "desc": "Drawn at the game's own 720p and upscaled to your screen with AMD FSR at full sharpening. Smooth on most PCs and light on your graphics card. Recommended.",
             "lines": [
               "--resolution_scale=1",
-              "--present_effect=bilinear",
-              "--tag_team_present_max_height=480",
-              "--online_trace=false",
-              "--online_desync_images=false"
+              "--present_effect=fsr",
+              "--tag_team_present_max_height=0",
+              "--anisotropic_override=5"
             ]
           },
           {
@@ -603,22 +602,23 @@
             ]
           },
           {
-            "id": "fsr1080",
-            "name": "Auto (sharpest for your screen)",
-            "desc": "Drawn to fit your screen (1440p on 1080p and bigger screens, so 1080p screens get a supersampled picture) and sharpened with AMD FSR at full strength. Recommended.",
+            "id": "potato480",
+            "name": "Potato (480p)",
+            "desc": "The lightest option, for weak PCs and laptops: the picture is shown at 480p and stretched to fit your screen, so it looks softer, and the fight recordings kept for testing are skipped. The game itself still draws at its own 720p.",
             "lines": [
-              "--tag_team_auto_resolution=true",
-              "--tag_team_present_max_height=0",
-              "--anisotropic_override=5"
+              "--resolution_scale=1",
+              "--present_effect=bilinear",
+              "--tag_team_present_max_height=480",
+              "--online_trace=false",
+              "--online_desync_images=false"
             ]
           },
           {
-            "id": "light720",
-            "name": "720p + FSR (light)",
-            "desc": "Drawn at 720p and upscaled to your screen with AMD FSR at full sharpening - softer than Auto, but much lighter on your graphics card.",
+            "id": "fsr1080",
+            "name": "Auto (sharpest for your screen)",
+            "desc": "Drawn to fit your screen (1440p on 1080p and bigger screens, so 1080p screens get a supersampled picture) and sharpened with AMD FSR at full strength. Sharpest, but heavy on your graphics card - pick it if your PC keeps a steady 60.",
             "lines": [
-              "--resolution_scale=1",
-              "--present_effect=fsr",
+              "--tag_team_auto_resolution=true",
               "--tag_team_present_max_height=0",
               "--anisotropic_override=5"
             ]
@@ -647,7 +647,15 @@
               "--rb3_ultrawide_aspect=2.3889"
             ]
           }
-        ]
+        ],
+        "profileReset": {
+          "id": "rb3-720p-2026-12",
+          "to": "light720",
+          "from": [
+            "fsr1080",
+            "q1440"
+          ]
+        }
       },
       "creators": {
         "title": "Developed with love by Katisaki & Treantz",

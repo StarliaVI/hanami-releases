@@ -1,5 +1,10 @@
 [
   {
+    "version": "4.7.2",
+    "date": "2026-12-18",
+    "notes": "- Raging Blast Reborn now plays at 720p by default, upscaled to your screen with AMD FSR. It's much lighter on your graphics card and runs smoothly on far more PCs. If you were on Auto or 1440p, you've been moved to 720p - you can switch back any time from the Graphics button on the game's page or in the game's Options.\n- New installs of Reborn start on 720p too."
+  },
+  {
     "version": "4.7.1",
     "date": "2026-12-14",
     "notes": "- Home fills your screen now: the game starts right under the top bar and the cards reach all the way down (taller screens get taller cards).\n- Wi-Fi / Ethernet in the top bar: your Wi-Fi signal in bars, or an Ethernet icon when you're plugged in.\n- News: the News card opens a Recent news pop-up on the home screen - pick a game, read its latest post and earlier news. Posts you haven't read are marked Unread.\n- The home shows the game's name beside its big cover."

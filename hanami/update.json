@@ -1,13 +1,13 @@
 {
-  "version": "4.7.1",
+  "version": "4.7.2",
   "electron": "45.3.2",
-  "date": "2026-12-14T20:56:45.766Z",
-  "notes": "- Home fills your screen now: the game starts right under the top bar and the cards reach all the way down (taller screens get taller cards).\n- Wi-Fi / Ethernet in the top bar: your Wi-Fi signal in bars, or an Ethernet icon when you're plugged in.\n- News: the News card opens a Recent news pop-up on the home screen - pick a game, read its latest post and earlier news. Posts you haven't read are marked Unread.\n- The home shows the game's name beside its big cover.",
+  "date": "2026-12-18T09:17:48.430Z",
+  "notes": "- Raging Blast Reborn now plays at 720p by default, upscaled to your screen with AMD FSR. It's much lighter on your graphics card and runs smoothly on far more PCs. If you were on Auto or 1440p, you've been moved to 720p - you can switch back any time from the Graphics button on the game's page or in the game's Options.\n- New installs of Reborn start on 720p too.",
   "files": [
     {
       "path": "app.asar",
-      "sha256": "6a8e4fc94b0094bf61a7adb0e67346c462c8e8713effbbb5c62df224d22f3a9c",
-      "size": 1909141
+      "sha256": "67158242a068b6fb95fc87376adbb859220d6b3508b986362e154db852365235",
+      "size": 1911260
     },
     {
       "path": "app.asar.unpacked/node_modules/@koromix/koffi-win32-x64/win32_x64/koffi.node",
