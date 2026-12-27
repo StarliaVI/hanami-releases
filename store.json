@@ -540,7 +540,13 @@
           "SDK/out",
           "rb1_cache",
           "rb1_iso.txt",
-          "install.log"
+          "install.log",
+          "RB1",
+          "mod_work/rb1_movie",
+          "TagTeam/story.txt",
+          "TagTeam/survival.txt",
+          "TagTeam/sim_dragon.txt",
+          "TagTeam/punching_machine.txt"
         ],
         "needs": "Raging Blast Reborn is built on your PC from your own discs: it needs your Raging Blast 2 (USA) and Raging Blast 1 (USA) ISOs. Pick your Raging Blast 2 ISO here, and the installer then asks for Raging Blast 1 (Reborn uses its characters and maps).\n\nFirst install only: to build the game, Hanami installs Microsoft's free C++ build tools if they're missing - Visual Studio Build Tools, plus CMake, Ninja and LLVM/Clang. Windows asks you to allow each one, and the Visual Studio Installer may pop up while they install - that's expected.\n\nPlease keep these tools installed afterwards: every Reborn update rebuilds the game on your PC with them, so removing them means the next update has to download them all again.\n\nBuilding takes about 10-25 minutes and needs about 40 GB free."
       },
@@ -552,25 +558,26 @@
       "credits": "Dragon Ball: Raging Blast Reborn by Myowcha. Tag Team + rollback online by a friend of the project. Built with ReXGlue (BSD).",
       "builds": [
         {
-          "version": "0.2.65",
-          "label": "BETA 0.5",
-          "file": "builds/rb3/RB3-REBORN-0.2.65-beta.zip.part0",
+          "version": "0.2.66",
+          "label": "BETA 0.5.1",
+          "file": "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part0",
           "parts": [
-            "builds/rb3/RB3-REBORN-0.2.65-beta.zip.part0",
-            "builds/rb3/RB3-REBORN-0.2.65-beta.zip.part1",
-            "builds/rb3/RB3-REBORN-0.2.65-beta.zip.part2",
-            "builds/rb3/RB3-REBORN-0.2.65-beta.zip.part3",
-            "builds/rb3/RB3-REBORN-0.2.65-beta.zip.part4",
-            "builds/rb3/RB3-REBORN-0.2.65-beta.zip.part5"
+            "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part0",
+            "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part1",
+            "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part2",
+            "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part3",
+            "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part4",
+            "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part5",
+            "builds/rb3/RB3-REBORN-0.2.66-beta.zip.part6"
           ],
-          "size": 358872646,
-          "date": "2026-12-10",
+          "size": 446264508,
+          "date": "2026-12-27",
           "rebuild": true,
-          "notes": "- New fighters: GT Goku (with his Super Saiyan, Super Saiyan 3 and Super Saiyan 4 forms), SSJ4 Vegeta, SSJ4 Gogeta, Pan and Evil Buu.\n- Planet Destruction: land Kid Buu's Planet Burst, Frieza (1st Form)'s Supernova or Super Perfect Cell's Spirit Bomb on an Earth stage and the planet is destroyed - a full cutscene, then the fight carries on in space. Works online and in Tag Team too.\n- Online: a FighterZ-style ping and input delay display, and the input delay now follows your ping during the match (1 frame under 60 ms, up to 6 frames from 180 ms).\n- New character select screen with an animated background.\n- Options > Advanced Binding: remap the controller and keyboard, with a layout for each player.\n- Options > Graphics: change graphics settings in the game, applied instantly.\n- Tag Team: rebuilt menus, a new Team Select menu, stacked health bars for your allies and enemies, and transformations now work.\n- Fixed the big frame-rate drop when a fight starts.\n- The RB2 versions of the stages and the RB1/RB2 stage toggle are removed - Reborn uses the RB1 stages only.\n- This update needs your Raging Blast 1 ISO once: it uses the one you picked last time if it's still there, otherwise it asks you for it.\n- Both players need BETA 0.5 to play online.\n",
+          "notes": "- Story Mode (BETA): Raging Blast 1's Story rebuilt inside Reborn - all 105 battles with their scenes, voices, special endings and perfect actions.\n- New modes: Sim Dragon, Survival and the Punching Machine.\n- New fighters: Baby Vegeta (with Super Baby 1, Super Baby 2 and Great Ape Baby), Hercule and Hirudegarn, all by Treantz. Pan and SSJ4 Vegeta have new models.\n- New stage: Planet Tuffle. Dynamic weather during matches, and Raging Soul brings a storm.\n- A whole new look: title screen, main menu, character select, stage select, VS screen, battle HUD, pause menu, Skill List, customization and Museum.\n- Online: every screen rebuilt, and ranked matches now count, with ranks and a worldwide leaderboard.\n- Training: an Input Delay setting.\n- This update needs your Raging Blast 1 ISO once: it uses the one you picked last time if it's still there, otherwise it asks you for it.\n- Both players need BETA 0.5.1 to play online.\n",
           "popup": {
-            "title": "What's new in BETA 0.5",
-            "subtitle": "New fighters and Planet Destruction ✿",
-            "notes": "## New fighters\n- GT Goku, with his Super Saiyan, Super Saiyan 3 and Super Saiyan 4 forms\n- SSJ4 Vegeta\n- SSJ4 Gogeta\n- Pan, with RB1-style cel shading and her own voice\n- Evil Buu, between Majin Buu and Super Buu on the grid\n- Every GT fighter has their own slot, supers, ultimates and lip sync\n## Planet Destruction\n- Land Kid Buu's Planet Burst, Frieza (1st Form)'s Supernova or Super Perfect Cell's Spirit Bomb on an Earth stage and the planet is destroyed: a full cutscene plays, then the fight carries on in space on Space Earth\n- Works online (both players see it at the same moment) and in Tag Team\n## Online\n- New connection display at the bottom of the screen, like FighterZ: your ping and your input delay\n- The input delay follows your ping and adjusts during the match: under 60 ms 1 frame, 60 ms 2, 90 ms 3, 120 ms 4, 150 ms 5, 180 ms and up 6\n- More accurate ping readings\n## Menus & options\n- New character select screen, based on Treevax's RB3 concept, with an animated background\n- Options > Advanced Binding: remap the controller and keyboard, with a separate layout for each player\n- Options > Graphics: change graphics settings in the game, applied instantly with no restart\n- Tag Team menu rebuilt with proper submenus for player count and team size\n- New Team Select menu for Tag Team: pick each player's team and the computer teams from a simple list\n## Gameplay & performance\n- Fixed the big frame-rate drop when a fight starts\n- Tag Team HUD: your allies' health bars stack in your corner and your enemies' in theirs; in Free For All the enemy you're targeting shows\n- Transformations now work in Tag Team\n## Removed\n- The RB2 versions of the stages and the RB1/RB2 stage toggle: Reborn uses the RB1 stages only\n## Updating\n- This update needs your Raging Blast 1 ISO once: it uses the one you picked last time if it's still there, otherwise it asks you for it\n- The game is rebuilt once on your PC after updating\n- Both players need BETA 0.5 to play online\n"
+            "title": "What's new in BETA 0.5.1",
+            "subtitle": "Story Mode, new fighters and a whole new look ✿",
+            "notes": "## Story Mode (BETA)\n- Raging Blast 1's Story is back, rebuilt from the ground up inside Reborn: all 105 battles with their scenes, voices, special endings and perfect actions\n- New saga and battle pages, and a 300-question Dragon Ball quiz while your battle loads\n- It's still in BETA, so don't expect it to be flawless\n## New modes\n- Sim Dragon: Budokai Tenkaichi 3's mode, remade in Reborn. Train, explore and hunt the Dragon Balls\n- Survival: the CPU has four health bars, you have two. How long can you last?\n- Punching Machine: the real one, with Videl, the announcer and high scores\n- The other Super Battle Trials are coming soon\n## New fighters\n- Baby Vegeta, with Super Baby 1, Super Baby 2 and Great Ape Baby, by Treantz\n- Hercule, by Treantz\n- Hirudegarn, by Treantz\n- Pan and SSJ4 Vegeta have new models\n- Evil Buu can block cancel again after his third smash\n## New stage & weather\n- Planet Tuffle, with buildings you can break\n- Dynamic weather: rain, storms, snow and more roll in during a match (you can turn it off in Options > Graphics)\n- Raging Soul now brings a storm with it\n## A whole new look\n- New title screen and main menu, and Raging Blast 1's opening movie\n- New character select, stage select globe and VS screen\n- New battle HUD, pause menu, Transform and Switching panels\n- New Skill List, customization, battle rules, Controller and Sound screens\n- New Museum: movies, BGM, encyclopedia, replays and pictures\n- New music track: Path of Hatred, by Treantz\n## Online\n- All online screens rebuilt, from the menus to the victory screen\n- Ranked matches now count: battle points, ranks and a worldwide leaderboard. Everyone starts at 0\n- World Tournament fixed after choosing your fighters\n## Training\n- Input Delay setting, so you can practise for laggy matches\n## Thank you, Treantz ❀\n- He built all three new fighters and brought his own song along. This update wouldn't be the same without him\n## Updating\n- This update needs your Raging Blast 1 ISO once (for Story Mode, the Punching Machine and the opening). It uses the one you picked last time if it's still there, otherwise it asks you\n- The game is rebuilt once on your PC after updating\n- Both players need BETA 0.5.1 to play online\n"
           }
         }
       ],
