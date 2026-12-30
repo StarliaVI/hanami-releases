@@ -1,5 +1,10 @@
 [
   {
+    "version": "5.0.0",
+    "date": "2026-12-30",
+    "notes": "## Hanami 1.0 is here\n- Hanami is officially out of beta! Thank you to everyone who tested it, broke it and told us about it ✿\n- The numbering starts fresh: this is 1.0, and every update from here counts up from it\n## A completely new look\n- The whole launcher has been redesigned, with a side menu, a big picture of the game you're on and a row of covers beside it\n- The background is now the wallpaper of whichever game you're on, brighter and with more of the picture showing\n- Leave Hanami alone for a few seconds and the menu fades away to show the wallpaper. Press anything to bring it back (you can turn this off in Settings)\n## New on Home\n- What's New: the latest from your Store games and from Hanami itself, always one press away. The bell opens it too\n- Quick buttons for your Steam library, your own games and adding a new one\n- Continue Playing, friends and achievements are further down the page\n## Also new\n- Search: press Y on a controller or F on a keyboard. Controllers get their own on-screen keys\n- Platforms: one page for Steam, the Hanami Store, the games on your PC and PS5 Remote Play\n- Your library has new filters for your own games and Hanami Store games\n- With a mouse, one click brings a game to the front and clicking the big picture starts it"
+  },
+  {
     "version": "4.7.2",
     "date": "2026-12-18",
     "notes": "- Raging Blast Reborn now plays at 720p by default, upscaled to your screen with AMD FSR. It's much lighter on your graphics card and runs smoothly on far more PCs. If you were on Auto or 1440p, you've been moved to 720p - you can switch back any time from the Graphics button on the game's page or in the game's Options.\n- New installs of Reborn start on 720p too."
